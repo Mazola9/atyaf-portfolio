@@ -1,300 +1,316 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أطياف عتودي — ملف الإنجاز</title>
-<meta name="description" content="ملف إنجاز أطياف محمد عتودي، طالبة ماجستير تقنيات التعليم بجامعة جازان.">
+<title>أطياف عتودي</title>
+<meta name="description" content="ملف إنجاز أطياف محمد عتودي — ماجستير تقنيات التعليم، جامعة جازان.">
 <meta property="og:title" content="أطياف عتودي — ملف الإنجاز">
-<meta property="og:description" content="أعمال ماجستير تقنيات التعليم معلّقة على جدار قَطّ عسيري.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfaf6'/%3E%3Cpath d='M0 22 8 10l8 12 8-12 8 12v10H0z' fill='%23c8322b'/%3E%3Cpath d='M0 32 8 22l8 10 8-10 8 10z' fill='%232b3f8c'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230d0d12'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23ffd460' font-family='serif'%3Eأ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --jiss:#fbfaf6;      /* جص */
-  --jiss-2:#f1eee6;
-  --ink:#1c1a17;       /* خط القَطّ الأسود */
-  --ochre:#d9a21b;
-  --red:#c8322b;
-  --green:#2e7d4f;
-  --indigo:#2b3f8c;
-  --wood:#4a3322;
-  --muted:#5d574e;
-  --kufi:"Reem Kufi",serif;
-  --naskh:"Noto Naskh Arabic",serif;
+  --bg:#0d0d12; --bg-1:#1a202c; --bg-2:#2d3748; --bg-3:#2d4059;
+  --text:#fff; --text-2:#e2e8f0; --muted:#9ea3ae;
+  --accent:#ffd460; --accent-2:#f6ad55; --accent-ink:#c79a1e; --on-accent:#1a202c;
+  --card:linear-gradient(160deg,#1a1a22,#101014);
+  --line:rgba(255,255,255,.08);
+  --glass:rgba(13,13,18,.62);
+  --nav-h:80px;
+  --f:"Rubik",system-ui,sans-serif; --script:"Aref Ruqaa",serif;
+}
+[data-theme=light]{
+  --bg:#f7fafc; --bg-1:#edf2f7; --bg-2:#e2e8f0; --bg-3:#d6e4ee;
+  --text:#1a202c; --text-2:#2d3748; --muted:#4a5568;
+  --accent:#2e86ab; --accent-2:#3182ce; --accent-ink:#1d5f7b; --on-accent:#fff;
+  --card:linear-gradient(160deg,#ffffff,#eef1f7);
+  --line:rgba(26,32,44,.1);
+  --glass:rgba(247,250,252,.7);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:var(--naskh);font-size:18px;line-height:1.9;color:var(--ink);
-  background:var(--jiss);
-  /* ملمس جص خفيف */
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .42 0 0 0 0 .36 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{font-family:var(--f);background:var(--bg);color:var(--text);line-height:1.75;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
-.wrap{width:min(1180px,92vw);margin-inline:auto}
-h1,h2,h3{font-family:var(--kufi);font-weight:700;line-height:1.35}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
-/* ===== شريط علوي ===== */
-.top{position:sticky;top:0;z-index:20;background:var(--jiss);border-bottom:2px solid var(--ink)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:62px}
-.brand{font-family:var(--kufi);font-size:1.25rem;text-decoration:none}
-.nav{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
-.nav a{white-space:nowrap;text-decoration:none;font-size:.95rem;padding:.3rem .7rem;border-radius:2px}
-.nav a:hover{background:var(--jiss-2)}
-.nav a[aria-current="true"]{background:var(--ink);color:var(--jiss)}
+/* ===== Navbar ===== */
+.navbar{position:sticky;top:0;z-index:50;height:var(--nav-h);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(1rem,4vw,3rem)}
+.navbar::before{content:"";position:absolute;inset:0;background:var(--glass);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line);z-index:-1}
+.logo{font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:.6rem}
+.logo i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--on-accent);font-style:normal;font-family:var(--script);font-size:1.3rem}
+.desktopMenu{display:flex;gap:.2rem;padding:.35rem;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid var(--line);backdrop-filter:blur(10px)}
+[data-theme=light] .desktopMenu{background:rgba(26,32,44,.04)}
+.desktopMenu a{padding:.45rem 1rem;border-radius:100px;font-size:.95rem;color:var(--text-2);transition:background .25s,color .25s}
+.desktopMenu a:hover{color:var(--text)}
+.desktopMenu a.active{background:var(--accent);color:var(--on-accent);font-weight:500}
+.nav-end{display:flex;justify-content:flex-end;align-items:center;gap:.6rem}
+.themeToggle{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(255,255,255,.05)}
+.themeToggle svg{width:20px;height:20px}
+.desktopMenuBtn{padding:.6rem 1.3rem;border-radius:100px;font-weight:500;color:var(--on-accent);background:linear-gradient(135deg,var(--accent),var(--accent-2));transition:transform .2s,box-shadow .2s}
+.desktopMenuBtn:hover,.pill-btn:hover{transform:scale(1.03);box-shadow:4px 8px 0 0 var(--accent-ink)}
+.desktopMenuBtn:active,.pill-btn:active{transform:scale(.97);box-shadow:2px 3px 0 0 var(--accent-ink)}
+.hamburger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
+.hamburger span{display:block;width:18px;height:2px;background:var(--text);margin:4px auto;border-radius:2px}
+.mobileMenu{display:none}
 
-/* ===== حزام القَطّ ===== */
-.band{display:block;width:100%;height:auto}
-.band-wrap{overflow:hidden;border-block:2px solid var(--ink)}
-.band-wrap.paint .band{clip-path:inset(0 0 0 100%);transition:clip-path 1.6s cubic-bezier(.6,.05,.25,1)}
-.band-wrap.paint.on .band{clip-path:inset(0 0 0 0)}
+/* ===== Hero ===== */
+.intro{min-height:calc(88vh - var(--nav-h));display:flex;align-items:center;justify-content:space-between;gap:3rem;padding:3rem clamp(1.2rem,6vw,6rem)}
+.intro-left{max-width:600px}
+.hello{font-size:1.4rem;color:var(--text-2);font-weight:500}
+.name{font-size:clamp(3.2rem,8.5vw,5.6rem);font-weight:800;line-height:1.1;margin:.3rem 0 .2rem}
+.introtwo{font-family:var(--script);font-size:clamp(2.1rem,5vw,3.3rem);color:var(--accent);line-height:1.4}
+.intro-p{color:var(--muted);font-size:1.08rem;margin:1.2rem 0 2rem;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.download{display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1.6rem;border-radius:100px;border:2px solid var(--accent);color:var(--accent);font-weight:500;transition:background .25s,color .25s}
+.download:hover{background:var(--accent);color:var(--on-accent)}
+.pill-btn{display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1.6rem;border-radius:100px;font-weight:500;color:var(--on-accent);background:linear-gradient(135deg,var(--accent),var(--accent-2));transition:transform .2s,box-shadow .2s}
+.intro-right{width:400px;flex:none;position:relative;aspect-ratio:1}
+.portrait{position:absolute;inset:8%;border-radius:50%;overflow:hidden;background:var(--bg-1);border:6px solid var(--accent);display:grid;place-items:center}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .ini{font-family:var(--script);font-size:9rem;color:var(--accent);line-height:1}
+.orbit{position:absolute;inset:0;border-radius:50%;border:1.5px dashed var(--line)}
+.tag{position:absolute;padding:.45rem 1rem;border-radius:100px;background:var(--bg-1);border:1px solid var(--line);font-size:.9rem;white-space:nowrap;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.tag b{color:var(--accent);font-weight:500}
+.t1{top:6%;left:-6%}.t2{bottom:14%;left:-12%}.t3{bottom:2%;right:4%}
 
-/* ===== الواجهة ===== */
-.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2.5rem,6vw,4rem)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
-.hero h1{font-size:clamp(3rem,10vw,6.4rem);line-height:1.05;letter-spacing:0}
-.hero h1 small{display:block;font-size:.32em;font-weight:500;color:var(--muted);margin-top:.6rem}
-.hero p{max-width:34ch;margin-top:1.4rem;font-size:1.12rem}
-.hero .meta{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.95rem;color:var(--muted)}
-.hero .meta b{color:var(--ink);font-weight:600}
+.fade{opacity:0;transform:translateY(24px);animation:fadeInUp .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fadeInUp{to{opacity:1;transform:none}}
 
-/* ===== الإطار المعلّق ===== */
-.frame{position:relative;background:var(--wood);padding:12px;
-  box-shadow:0 1px 0 #2b1d12,0 18px 30px -18px rgba(40,28,16,.55),0 4px 8px -4px rgba(40,28,16,.35)}
-.frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(255,255,255,.08);pointer-events:none}
-.frame .mat{background:#fff;padding:clamp(10px,2vw,18px)}
-.frame img{width:100%;height:100%;object-fit:cover;background:var(--jiss-2)}
-.credit{font-size:.78rem;color:var(--muted);margin-top:.7rem}
-.credit a{text-underline-offset:3px}
-.hang{position:relative;padding-top:34px}
-.hang::before{ /* الخيط */
-  content:"";position:absolute;top:6px;left:50%;width:46%;height:30px;transform:translateX(-50%);
-  background:
-    linear-gradient(to bottom right,transparent calc(50% - 1px),#7a6a58 50%,transparent calc(50% + 1px)) left/50% 100% no-repeat,
-    linear-gradient(to bottom left,transparent calc(50% - 1px),#7a6a58 50%,transparent calc(50% + 1px)) right/50% 100% no-repeat}
-.hang::after{ /* المسمار */
-  content:"";position:absolute;top:0;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;
-  background:radial-gradient(circle at 35% 35%,#bdb2a4,#5f554a)}
+/* ===== Slides ===== */
+.slide{position:relative;background:var(--bg-1);border-radius:28px 28px 0 0;box-shadow:0 -18px 44px rgba(0,0,0,.38);padding:clamp(3rem,7vw,5.5rem) clamp(1.2rem,6vw,6rem);margin-top:-28px}
+.slide:nth-of-type(even){background:var(--bg)}
+[data-theme=light] .slide{box-shadow:0 -18px 44px rgba(26,32,44,.1)}
+.kicker{color:var(--accent);font-weight:500;font-size:1rem}
+.title{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800;line-height:1.25;margin:.2rem 0 1rem}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:2.4rem}
+.inner{max-width:1180px;margin-inline:auto}
 
-/* ===== عناوين الأقسام ===== */
-section{padding:clamp(3rem,7vw,5.5rem) 0}
-.sec-head{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:end;margin-bottom:clamp(1.8rem,4vw,3rem)}
-.sec-head h2{font-size:clamp(2rem,5vw,3.1rem)}
-.sec-head p{color:var(--muted);max-width:52ch;padding-bottom:.45rem}
+/* About */
+.aboutMain{border-radius:32px;background:var(--card);border:1px solid var(--line);padding:clamp(1.6rem,4vw,3rem);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.aboutMain p.lead{font-size:clamp(1.1rem,2vw,1.3rem);color:var(--text-2)}
+.facts{display:grid;gap:.8rem}
+.fact{display:flex;gap:1rem;align-items:flex-start;padding:1rem 1.1rem;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+[data-theme=light] .fact{background:#fff}
+.fact .ic{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:var(--on-accent)}
+.fact .ic svg{width:22px;height:22px}
+.fact b{display:block;font-weight:500}
+.fact span{color:var(--muted);font-size:.95rem}
 
-/* ===== من أنا ===== */
-.about .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
-.about .lead{font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.8}
-.facts{margin-top:2rem;border-top:2px solid var(--ink)}
-.facts div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid #d8d2c4}
-.facts dt{font-family:var(--kufi);font-weight:500}
-.facts dd{color:var(--ink)}
-.skills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
-.skills span{border:1.5px solid var(--ink);padding:.1rem .75rem;font-size:.92rem;background:#fff}
+/* Theory */
+.belief{font-family:var(--script);font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--accent);line-height:1.6;max-width:30ch;margin-bottom:2.4rem}
+.rec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.rec-card{position:relative;border-radius:16px;background:var(--card);border:1px solid var(--line);padding:1.6rem 1.6rem 1.4rem;overflow:hidden;transition:transform .3s}
+.rec-card:hover{transform:translateY(-4px)}
+.rec-card::before{content:"”";position:absolute;top:-.4rem;left:1rem;font-size:6rem;line-height:1;color:var(--accent);opacity:.18;font-family:serif}
+.rec-card h3{font-size:1.25rem;font-weight:700;display:flex;align-items:center;gap:.6rem}
+.rec-edge-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(255,212,96,.15)}
+[data-theme=light] .rec-edge-dot{box-shadow:0 0 0 5px rgba(46,134,171,.15)}
+.rec-card p{color:var(--text-2);margin-top:.6rem}
+.rec-card .use{margin-top:1rem;display:inline-block;font-size:.85rem;padding:.25rem .8rem;border-radius:100px;border:1px solid var(--line);color:var(--muted)}
 
-/* ===== المعرض ===== */
-.guide{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:2.4rem}
-.guide button{font:inherit;font-size:.92rem;cursor:pointer;background:#fff;border:1.5px solid var(--ink);padding:.2rem .85rem;color:var(--ink)}
-.guide button[aria-pressed="true"]{background:var(--ink);color:var(--jiss)}
-.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.4rem,3vw,2.6rem) clamp(1rem,2.6vw,2.2rem);align-items:start}
-.piece{grid-column:span 4;cursor:pointer}
-.piece.wide{grid-column:span 5}
-.piece.tall{grid-column:span 3}
-.piece:nth-child(3n+2){margin-top:3.2rem}
-.piece:nth-child(4n+3){margin-top:1.4rem}
-.piece:nth-child(odd) .frame{transform:rotate(-.6deg)}
-.piece:nth-child(even) .frame{transform:rotate(.5deg)}
-.piece .frame{transition:transform .35s ease}
-.piece:hover .frame,.piece:focus-visible .frame{transform:rotate(0) translateY(-3px)}
-.piece .mat{aspect-ratio:3/4}
-.piece.wide .mat{aspect-ratio:4/3}
-.piece .ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:1rem;font-family:var(--kufi);font-size:1.05rem;line-height:1.6;background:var(--jiss-2);border-top:10px solid var(--c,var(--red))}
-.label{background:#fff;border:1px solid #d8d2c4;padding:.7rem .9rem .8rem;margin:1rem auto 0;width:88%;box-shadow:0 2px 0 #e7e2d6}
-.label h3{font-family:var(--naskh);font-weight:700;font-size:1rem;line-height:1.6}
-.label p{font-size:.84rem;color:var(--muted);line-height:1.7}
-.label .kind{display:inline-block;margin-top:.35rem;font-size:.78rem;border-inline-start:6px solid var(--c,var(--red));padding-inline-start:.45rem;color:var(--ink)}
-.piece[hidden]{display:none}
+/* Projects */
+.current-project{display:grid;grid-template-columns:1fr 1.1fr;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);margin-bottom:2.2rem;min-height:300px}
+.cp-media{position:relative;background:var(--bg-3);cursor:pointer;min-height:240px}
+.cp-body{padding:clamp(1.4rem,3vw,2.4rem);display:flex;flex-direction:column;justify-content:center}
+.live{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;color:#22c55e;font-weight:500}
+.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:livePulse 1.8s infinite}
+@keyframes livePulse{50%{opacity:.25}}
+.cp-body h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;margin:.4rem 0 .6rem;line-height:1.35}
+.cp-body p{color:var(--muted)}
+.filters{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;margin-bottom:1.6rem;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{white-space:nowrap;padding:.45rem 1rem;border-radius:100px;border:1px solid var(--line);color:var(--text-2);font-size:.92rem;transition:background .2s}
+.filters button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:transparent}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pcard{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.pcard[hidden]{display:none}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.cover{position:absolute;inset:0;padding:1.1rem 1.2rem;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.cover small{font-size:.78rem;opacity:.85}
+.cover strong{font-size:1.15rem;line-height:1.5;font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.cover::after{content:"";position:absolute;inset:auto -30px -60px auto;width:170px;height:170px;border-radius:50%;border:26px solid rgba(255,255,255,.12)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .5s,transform .6s}
+.thumb img.ok{opacity:1}
+.pcard:hover .thumb img{transform:scale(1.05)}
+.pbody{padding:1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.pbody h3{font-size:1.05rem;font-weight:700;line-height:1.55}
+.pbody .meta{font-size:.86rem;color:var(--muted)}
+.pbody .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.5rem}
+.chip{font-size:.78rem;padding:.2rem .7rem;border-radius:100px;background:rgba(255,212,96,.12);color:var(--accent)}
+[data-theme=light] .chip{background:rgba(46,134,171,.12)}
+.open{font-size:.88rem;color:var(--text-2)}
 
-/* المشروع المميّز */
-.feature{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,5vw,4rem);align-items:center;margin-bottom:clamp(3rem,7vw,5rem)}
-.feature .mat{aspect-ratio:4/3;cursor:pointer}
-.feature h3{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:.8rem}
-.feature .label{width:auto;margin:0}
-.btn{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font:inherit;font-size:.98rem;cursor:pointer;background:var(--ink);color:var(--jiss);border:0;padding:.5rem 1.2rem;text-decoration:none}
-.btn:hover{background:var(--indigo)}
+/* Experience timeline */
+.cols{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.resume-timeline{position:relative}
+.resume-job{position:relative;padding:0 2rem 2rem 0;border-right:2px solid var(--line)}
+.resume-job:last-child{padding-bottom:0}
+.resume-job::before{content:"";position:absolute;right:-9px;top:.35rem;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.resume-job time{font-size:.88rem;color:var(--accent)}
+.resume-job h3{font-size:1.15rem;font-weight:700;margin:.15rem 0}
+.resume-job p{color:var(--muted);font-size:.96rem}
+.box{border-radius:20px;background:var(--card);border:1px solid var(--line);padding:1.6rem}
+.box h3{font-size:1.15rem;font-weight:700;margin-bottom:1rem}
+.resume-pill{display:inline-block;margin:0 0 .5rem .4rem;padding:.4rem .95rem;border-radius:100px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:.92rem}
+[data-theme=light] .resume-pill{background:#fff}
+.train{list-style:none;margin-top:1.6rem}
+.train li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.train li:last-child{border:0}
+.train span{color:var(--accent);white-space:nowrap}
 
-/* ===== الأسس النظرية ===== */
-.theory{background:var(--ink);color:var(--jiss)}
-.theory .sec-head p{color:#c9c2b4}
-.belief{font-family:var(--kufi);font-weight:500;font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.6;max-width:30ch;margin-bottom:clamp(2rem,5vw,3.5rem)}
-.th-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(2rem,5vw,4rem)}
-.th{padding:1.3rem 0;border-top:1px solid #4a453d}
-.th h3{font-size:1.3rem;display:flex;align-items:center;gap:.7rem}
-.th h3 i{width:14px;height:14px;flex:none;background:var(--c);transform:rotate(45deg)}
-.th p{color:#ddd6c8;margin-top:.4rem;font-size:1rem}
-.th p em{font-style:normal;color:#fff;border-bottom:1px solid var(--c)}
+/* Contact */
+.contact-slide{text-align:center;padding-bottom:3rem}
+.contact-slide .title{font-size:clamp(2.2rem,6vw,4rem)}
+.contact-slide .introtwo{margin-bottom:1.6rem}
+.mail{direction:ltr;font-size:clamp(1rem,2.4vw,1.3rem)}
+.foot{margin-top:4rem;color:var(--muted);font-size:.85rem}
 
-/* ===== البكالوريوس ===== */
-.bach .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
-.bach .mat{aspect-ratio:3/4}
-.timeline{list-style:none;border-inline-start:2px solid var(--ink);padding-inline-start:1.4rem}
-.timeline li{position:relative;padding-bottom:1.6rem}
-.timeline li::before{content:"";position:absolute;inset-inline-start:calc(-1.4rem - 8px);top:.55rem;width:14px;height:14px;background:var(--c);transform:rotate(45deg);border:2px solid var(--jiss)}
-.timeline time{font-size:.88rem;color:var(--muted)}
-.timeline h3{font-family:var(--naskh);font-size:1.1rem;font-weight:700}
-.courses{margin-top:2.4rem}
-.courses h3{font-size:1.25rem;margin-bottom:.6rem}
-.courses table{width:100%;border-collapse:collapse;font-size:.95rem}
-.courses td{padding:.55rem 0;border-bottom:1px solid #d8d2c4;vertical-align:top}
-.courses td:last-child{text-align:left;color:var(--muted);white-space:nowrap;padding-inline-start:1rem}
-
-/* ===== الختام ===== */
-.foot{padding:clamp(3rem,7vw,5rem) 0 2rem}
-.foot .wrap{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end}
-.foot h2{font-size:clamp(1.8rem,4.5vw,2.8rem)}
-.foot a.mail{font-size:clamp(1.1rem,2.6vw,1.5rem);text-decoration-thickness:2px;text-underline-offset:6px;direction:ltr;display:inline-block;margin-top:.6rem}
-.foot small{display:block;margin-top:3rem;color:var(--muted);font-size:.8rem;grid-column:1/-1}
-
-/* ===== العارض ===== */
-dialog{border:0;padding:0;width:min(1000px,94vw);height:min(88vh,900px);background:var(--jiss);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
-dialog::backdrop{background:rgba(28,26,23,.72)}
+/* Viewer */
+dialog{margin:auto;border:0;padding:0;width:min(1080px,94vw);height:min(88vh,920px);border-radius:26px;overflow:hidden;background:var(--bg-1);color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog[open]{animation:modalContentPop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes modalContentPop{from{opacity:0;transform:scale(.94)}}
+dialog::backdrop{background:rgba(5,5,8,.7);backdrop-filter:blur(6px)}
 .dlg{display:grid;grid-template-rows:auto 1fr;height:100%}
-.dlg header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem;border-bottom:2px solid var(--ink)}
-.dlg header h3{font-family:var(--naskh);font-size:1rem}
-.dlg header div{display:flex;gap:.4rem}
-.dlg header a,.dlg header button{font:inherit;font-size:.88rem;background:#fff;border:1.5px solid var(--ink);padding:.15rem .7rem;cursor:pointer;text-decoration:none;color:var(--ink)}
+.dlg header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.2rem;border-bottom:1px solid var(--line)}
+.dlg h3{font-size:1rem;font-weight:500}
+.dlg .acts{display:flex;gap:.5rem}
+.dlg .acts a,.dlg .acts button{padding:.35rem .95rem;border-radius:100px;border:1px solid var(--line);font-size:.88rem}
+.dlg .acts a{background:var(--accent);color:var(--on-accent);border-color:transparent}
 .dlg iframe{width:100%;height:100%;border:0;background:#fff}
 
-/* ===== جوال ===== */
-@media (max-width:860px){
-  .hero .wrap,.about .wrap,.bach .wrap,.feature,.foot .wrap{grid-template-columns:1fr}
-  .hero .frame{max-width:520px}
-  .th-list{grid-template-columns:1fr}
-  .sec-head{grid-template-columns:1fr;gap:.4rem}
-  .wall{grid-template-columns:repeat(2,1fr)}
-  .piece,.piece.wide,.piece.tall{grid-column:span 1}
-  .piece.wide{grid-column:span 2}
-  .piece:nth-child(n){margin-top:0}
-  .piece:nth-child(even){margin-top:2rem}
-  .facts div{grid-template-columns:7rem 1fr}
+@media (min-width:1024px){html{scroll-snap-type:y proximity}.intro,.slide{scroll-snap-align:start}}
+@media (max-width:1024px){
+  .intro{flex-direction:column-reverse;text-align:center;justify-content:center}
+  .intro-left{margin-inline:auto}.btns{justify-content:center}.intro-p{margin-inline:auto}
+  .intro-right{width:min(320px,74vw)}
+  .projects{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:480px){
-  body{font-size:17px}
-  .wall{grid-template-columns:1fr}
-  .piece.wide{grid-column:span 1}
-  .piece:nth-child(even){margin-top:0}
+@media (max-width:900px){
+  :root{--nav-h:64px}
+  .desktopMenu,.desktopMenuBtn{display:none}
+  .hamburger{display:block}
+  .navbar{grid-template-columns:1fr auto}
+  .mobileMenu{display:grid;position:fixed;top:calc(var(--nav-h) + 8px);inset-inline:12px;z-index:49;padding:.6rem;border-radius:22px;background:var(--bg-1);border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.4);transform-origin:top;transform:scaleY(.9);opacity:0;pointer-events:none;transition:.25s}
+  .mobileMenu.open{opacity:1;transform:none;pointer-events:auto}
+  .mobileMenu a{padding:.85rem 1rem;border-radius:14px;font-size:1.05rem}
+  .mobileMenu a.active{background:var(--accent);color:var(--on-accent)}
+  .aboutMain,.cols,.current-project{grid-template-columns:1fr}
+  .rec-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .projects{grid-template-columns:1fr}
+  .t1{left:-2%}.t2{left:-4%}
+  .portrait .ini{font-size:7rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .band-wrap.paint .band{clip-path:none;transition:none}
-  .piece .frame{transition:none}
+  .fade{animation:none;opacity:1;transform:none}
+  .live i,dialog[open]{animation:none}
 }
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top">أطياف عتودي</a>
-    <nav class="nav" aria-label="أقسام الملف">
-      <a href="#about">من أنا</a>
-      <a href="#works">أعمال الماجستير</a>
-      <a href="#theory">الأسس النظرية</a>
-      <a href="#bachelor">البكالوريوس</a>
-      <a href="#contact">تواصل</a>
-    </nav>
+<nav class="navbar" aria-label="القائمة الرئيسية">
+  <a class="logo" href="#home"><i>أ</i><span>أطياف</span></a>
+  <div class="desktopMenu" id="menu"></div>
+  <div class="nav-end">
+    <button class="themeToggle" id="theme" type="button" aria-label="تبديل الوضع الفاتح والداكن"></button>
+    <a class="desktopMenuBtn" href="#contact">تواصلي معي</a>
+    <button class="hamburger" id="burger" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-</header>
+</nav>
+<div class="mobileMenu" id="mmenu"></div>
 
-<main id="top">
-  <section class="hero" aria-label="الواجهة">
-    <div class="wrap">
-      <div>
-        <h1 id="name"></h1>
-        <p id="intro"></p>
-        <div class="meta" id="meta"></div>
+<main>
+  <header class="intro" id="home">
+    <div class="intro-left">
+      <p class="hello fade" style="animation-delay:.05s">مرحبًا، أنا</p>
+      <h1 class="name fade" style="animation-delay:.15s" id="name"></h1>
+      <p class="introtwo fade" style="animation-delay:.3s" id="script"></p>
+      <p class="intro-p fade" style="animation-delay:.45s" id="intro"></p>
+      <div class="btns fade" style="animation-delay:.6s">
+        <a class="pill-btn" href="#works">تصفّح أعمالي</a>
+        <a class="download" href="#about">تعرّف عليّ</a>
       </div>
-      <figure>
-        <div class="hang"><div class="frame"><div class="mat" style="aspect-ratio:4/3"><img id="heroImg" alt="جدار مزخرف بفن القَطّ العسيري بألوان الأحمر والأصفر والأخضر والأزرق"></div></div></div>
-        <figcaption class="credit" id="heroCredit"></figcaption>
-      </figure>
     </div>
-  </section>
+    <div class="intro-right fade" style="animation-delay:.25s">
+      <div class="orbit"></div>
+      <div class="portrait" id="portrait"></div>
+      <span class="tag t1" id="tag1"></span>
+      <span class="tag t2" id="tag2"></span>
+      <span class="tag t3" id="tag3"></span>
+    </div>
+  </header>
 
-  <div class="band-wrap paint" data-band="0"></div>
-
-  <section class="about" id="about">
-    <div class="wrap">
-      <div>
-        <div class="sec-head"><h2>من أنا</h2></div>
+  <section class="slide" id="about">
+    <div class="inner">
+      <p class="kicker">من أنا</p>
+      <h2 class="title" id="aboutTitle"></h2>
+      <div class="aboutMain">
         <p class="lead" id="aboutLead"></p>
-        <div class="skills" id="skills"></div>
+        <div class="facts" id="facts"></div>
       </div>
-      <dl class="facts" id="facts"></dl>
     </div>
   </section>
 
-  <div class="band-wrap paint" data-band="1"></div>
-
-  <section id="works">
-    <div class="wrap">
-      <div class="sec-head"><h2>أعمال الماجستير</h2><p>كل عمل معلّق على الجدار مع بطاقته. اضغط على أي إطار ليفتح الملف هنا في الصفحة.</p></div>
-      <div class="feature" id="feature"></div>
-      <div class="guide" id="guide" role="group" aria-label="تصفية حسب المقرر"></div>
-      <div class="wall" id="wall"></div>
-    </div>
-  </section>
-
-  <div class="band-wrap paint" data-band="2"></div>
-
-  <section class="theory" id="theory">
-    <div class="wrap">
-      <div class="sec-head"><h2>الأسس النظرية</h2><p>النظريات التي أرجع إليها حين أصمم موقفًا تعليميًا، وكيف ظهرت في أعمالي.</p></div>
+  <section class="slide" id="theory">
+    <div class="inner">
+      <p class="kicker">الأسس النظرية</p>
+      <h2 class="title">النظريات التي أصمّم بها</h2>
       <p class="belief" id="belief"></p>
-      <div class="th-list" id="theories"></div>
+      <div class="rec-grid" id="theories"></div>
     </div>
   </section>
 
-  <div class="band-wrap paint" data-band="3"></div>
+  <section class="slide" id="works">
+    <div class="inner">
+      <p class="kicker">أعمال الماجستير</p>
+      <h2 class="title">مشاريعي وأوراقي</h2>
+      <p class="sub">اضغط على أي عمل ليفتح هنا في الصفحة.</p>
+      <article class="current-project" id="feature"></article>
+      <div class="filters" id="filters" role="group" aria-label="تصفية حسب المقرر"></div>
+      <div class="projects" id="projects"></div>
+    </div>
+  </section>
 
-  <section class="bach" id="bachelor">
-    <div class="wrap">
-      <figure>
-        <div class="hang"><div class="frame"><div class="mat"><img id="bachImg" loading="lazy" alt="داخل بيت تراثي في قرية رجال ألمع بعسير"></div></div></div>
-        <figcaption class="credit" id="bachCredit"></figcaption>
-      </figure>
-      <div>
-        <div class="sec-head"><h2>البكالوريوس والخبرة</h2></div>
-        <ol class="timeline" id="timeline"></ol>
-        <div class="courses"><h3>الدورات التدريبية</h3><table><tbody id="training"></tbody></table></div>
+  <section class="slide" id="journey">
+    <div class="inner">
+      <p class="kicker">المسيرة</p>
+      <h2 class="title">التعليم والخبرة</h2>
+      <div class="cols">
+        <div class="resume-timeline" id="timeline"></div>
+        <div class="box">
+          <h3>المهارات</h3>
+          <div id="skills"></div>
+          <ul class="train" id="training"></ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="band-wrap" data-band="0"></div>
-
-  <footer class="foot" id="contact">
-    <div class="wrap">
-      <div>
-        <h2>للتواصل</h2>
-        <a class="mail" id="mail"></a>
-      </div>
-      <small id="fineprint"></small>
+  <section class="slide contact-slide" id="contact">
+    <div class="inner">
+      <p class="kicker">تواصل</p>
+      <h2 class="title">لنصمّم تعلّمًا يُرى</h2>
+      <p class="introtwo">يسعدني تواصلك</p>
+      <a class="pill-btn mail" id="mail"></a>
+      <p class="foot" id="foot"></p>
     </div>
-  </footer>
+  </section>
 </main>
 
 <dialog id="viewer" aria-labelledby="vTitle">
   <div class="dlg">
     <header>
       <h3 id="vTitle"></h3>
-      <div><a id="vOpen" target="_blank" rel="noopener">فتح في درايف</a><button type="button" id="vClose">إغلاق</button></div>
+      <div class="acts"><a id="vOpen" target="_blank" rel="noopener">فتح في درايف</a><button type="button" id="vClose">إغلاق</button></div>
     </header>
     <iframe id="vFrame" title="عرض الملف" allow="autoplay"></iframe>
   </div>
@@ -303,197 +319,166 @@ dialog::backdrop{background:rgba(28,26,23,.72)}
 <script>
 /* ================= البيانات — عدّلها من هنا ================= */
 const S = {
-  name: 'أطياف محمد عتودي',
-  role: 'طالبة ماجستير تقنيات التعليم — جامعة جازان',
-  intro: 'معلمة رياض أطفال سابقًا، أصوّر وأصمم، وأبحث عن طرق تجعل التعلّم شيئًا يُرى ويُلمس قبل أن يُحفظ.',
-  meta: [['من','أبها، عسير'],['أدرس في','جامعة جازان'],['التخصص','تقنيات التعليم']],
+  name: 'أطياف عتودي',
+  fullName: 'أطياف محمد عتودي',
+  script: 'معلّمة تصمّم التعلّم',
+  intro: 'خريجة رياض أطفال، وطالبة ماجستير تقنيات التعليم في جامعة جازان. أصوّر وأصمم، وأبني تجارب تعلّم رقمية تفاعلية تخدم المتعلم فعلًا.',
+  photo: '',            /* ضع هنا رابط صورتها أو اسم ملف مثل photo.jpg */
+  tags: [['من <b>أبها</b>','t1'],['ماجستير <b>تقنيات التعليم</b>','t2'],['<b>ممتاز</b> مع مرتبة الشرف','t3']],
   email: 'atyaf871@outlook.sa',
-  about: 'تخرجت في رياض الأطفال، وتعلمت هناك أن الطفل يفهم بعينه ويده قبل أذنه. أكمل اليوم في تقنيات التعليم لأبني على هذا: بيئات تعلم رقمية تفاعلية، مدروسة، وتخدم المتعلم فعلًا. أحمل الكاميرا معي دائمًا، وأظن أن الصورة الجيدة درس قصير.',
+  aboutTitle: 'من الروضة إلى تقنيات التعليم',
+  about: 'تخرجت في رياض الأطفال، وتعلمت هناك أن الطفل يفهم بعينه ويده قبل أذنه. أكمل اليوم في تقنيات التعليم لأبني على هذا: بيئات تعلم رقمية تفاعلية ومدروسة. أحمل الكاميرا معي دائمًا، وأرى أن الصورة الجيدة درس قصير، وأسعى لتطوير مهاراتي المعرفية والتقنية والبحثية باستمرار.',
   facts: [
-    ['الماجستير','تقنيات التعليم، جامعة جازان (قيد الدراسة)'],
-    ['البكالوريوس','رياض الأطفال، جامعة جازان — ممتاز مع مرتبة الشرف الثانية'],
-    ['الخبرة','معلمة رياض أطفال، شركة الفرسان المكية (٢٠٢٣–٢٠٢٤)'],
-    ['الاهتمام','تصميم تجارب تعلم تفاعلية، والوسائط المتعددة، والذكاء الاصطناعي في التعليم']
+    ['cap','الماجستير','تقنيات التعليم — جامعة جازان'],
+    ['star','البكالوريوس','رياض الأطفال — ممتاز مع مرتبة الشرف الثانية'],
+    ['work','الخبرة','معلمة رياض أطفال، شركة الفرسان المكية'],
+    ['cam','الشغف','التصوير والتصميم البصري']
   ],
-  skills: ['التصوير الفوتوغرافي','التصميم والإبداع البصري','الأدوات والتطبيقات الرقمية','البحث والاستكشاف','العمل الجماعي','إدارة الوقت'],
 
-  /* المقررات: c = لون حزام البطاقة */
+  belief: 'أؤمن أن المتعلم يبني فهمه بنفسه حين يرى ويجرّب، ودوري أن أصمم له الطريق.',
+  theories: [
+    {n:'البنائية', t:'المتعلم يبني المعرفة من خبرته ونشاطه. رأيت هذا في الروضة كل يوم، وهو أساس فكرة الفصل المقلوب: يتعرف الطالب على المحتوى في البيت، ويبني فهمه بالنشاط داخل الفصل.', use:'خطة الفصل المقلوب'},
+    {n:'الحمل المعرفي والوسائط المتعددة', t:'الصورة مع الكلمة أقوى من الكلمة وحدها، بشرط ألا نُثقل الذاكرة. أطبّق مبادئ ماير حين أصمم عروضي ومقرراتي الإلكترونية.', use:'تصميم المقررات الإلكترونية'},
+    {n:'السلوكية', t:'التكرار والتغذية الراجعة الفورية يثبّتان التعلم، وهذا ما بحثته في أثر الاختبارات القصيرة المتكررة على تحسين الفهم.', use:'بحث الاختبارات القصيرة'},
+    {n:'الاتصالية', t:'التعلم اليوم شبكة من المصادر والأشخاص والمنصات، ومنها انطلقت أوراقي عن المنصات الإلكترونية والتعليم الإلكتروني والذكاء الاصطناعي.', use:'المنصات الإلكترونية'}
+  ],
+
   courses: [
-    {id:'proj', n:'إدارة المشاريع التعليمية', p:'د. إبراهيم أحمد غاشم', c:'var(--red)'},
-    {id:'trend',n:'الاتجاهات الحديثة في تقنيات التعليم', p:'د. إبراهيم أحمد غاشم', c:'var(--ochre)'},
-    {id:'el',   n:'التعليم الإلكتروني', p:'د. أحمد مفرح آل مفرح', c:'var(--indigo)'},
-    {id:'des',  n:'التصميم التعليمي', p:'د. إياد أبو شملة حكمي', c:'var(--green)'},
-    {id:'ecd',  n:'تصميم المقررات الإلكترونية', p:'', c:'var(--indigo)'},
-    {id:'txt',  n:'نصوص مختارة في تقنيات التعليم', p:'د. بتول عبد الباقي سعيد', c:'var(--green)'},
-    {id:'res',  n:'مناهج البحث', p:'د. حسن صميلي', c:'var(--ochre)'},
-    {id:'stat', n:'الإحصاء التربوي', p:'د. علي بن محمد زكري', c:'var(--red)'}
+    {id:'proj', n:'إدارة المشاريع التعليمية', p:'د. إبراهيم أحمد غاشم', g:['#c2410c','#f59e0b']},
+    {id:'trend',n:'الاتجاهات الحديثة', p:'د. إبراهيم أحمد غاشم', g:['#7c3aed','#db2777']},
+    {id:'el',   n:'التعليم الإلكتروني', p:'د. أحمد مفرح آل مفرح', g:['#1d4ed8','#06b6d4']},
+    {id:'des',  n:'التصميم التعليمي', p:'د. إياد أبو شملة حكمي', g:['#047857','#84cc16']},
+    {id:'ecd',  n:'تصميم المقررات الإلكترونية', p:'', g:['#0f766e','#2dd4bf']},
+    {id:'txt',  n:'نصوص مختارة', p:'د. بتول عبد الباقي سعيد', g:['#9f1239','#fb7185']},
+    {id:'res',  n:'مناهج البحث', p:'د. حسن صميلي', g:['#334155','#64748b']},
+    {id:'stat', n:'الإحصاء التربوي', p:'د. علي بن محمد زكري', g:['#a16207','#facc15']}
   ],
-
-  /* العمل المميّز أعلى الجدار */
   feature: {t:'النظارة الذكية للمترجم التعليمي', k:'فكرة مشروع', course:'trend', id:'1mVDvvGoTBG9WXtXL07jW3FtsVDkNhUdF',
     d:'فكرة لنظارة ذكية تساعد المترجم في الموقف التعليمي، تجمع بين التقنية القابلة للارتداء وحاجة حقيقية داخل الفصل.'},
-
-  /* الأعمال: [العنوان، النوع، المقرر، معرّف درايف، شكل الإطار] */
+  /* [العنوان، النوع، المقرر، معرّف درايف] */
   works: [
-    ['خطة إدارة مشروع: الفصل المقلوب المدعوم بالذكاء الاصطناعي','خطة مشروع','proj','1h8vwLjTAmxp5LDsbQGYhSZgPIiOp_E3b','wide'],
-    ['إدارة تكامل المشروع','عرض','proj','1VavM2fRhicnCUXzcTRtx_UyM63pUm0Lk',''],
-    ['إدارة التواصل في المشروع','ورقة علمية','proj','1N5foGnrCf_brgqIhWnoUwAC3xuDxlgWA','tall'],
-    ['مواصفات التقنيات الحديثة','عرض','trend','1Zf08aBMvPlHj3GsoGR_7MRPXjMP1IAsk','wide'],
-    ['العلاقة بين التعليم الإلكتروني والذكاء الاصطناعي','ورقة بحثية','el','1eAWsA0lkgqbxDkba3C9n9Yaj5eNVOsyM',''],
-    ['المنصات الإلكترونية','عرض','el','1A8UhXEYPBtH5cTyWP_PbNt9_CfTP7Y7b','tall'],
-    ['كفايات الأفراد المتبنين للتقنيات الحديثة','ورقة بحثية','el','1OVJ4zW8j7CAuo_zDCiJJmPE_Yt6IZFVb',''],
-    ['مرحلة التحليل','تكليف','des','1FLIKPOLFZCMAjr-udaa94Yhhj3s6MLLS','tall'],
-    ['تصميم وتطوير مقررات التعليم الإلكتروني','عرض','ecd','1BZOhX5N88ho6jJxNC3WA1Tp96pKPkBvS','wide'],
-    ['قراءة تحليلية: واقع التعليم الإلكتروني في كلية التربية','قراءة تحليلية','txt','17yKyHpuxPxq-78yJ2-tTVN6EhyLbJvn-',''],
-    ['أثر الاختبارات القصيرة المتكررة على تحسين الفهم','بحث','res','1RwvoPeThUuzjcy2eZpZ0Q8oJP3ZjpCcX','tall'],
-    ['المنهج التجريبي','عرض','res','1al2hNWGHNC-VsLrs-V1uEqCHEKD7wjOz',''],
-    ['تحليل المحتوى','عرض','res','1Tpb-24LqvnQaT9oC3U4odKQ6EW1tZnaD','wide'],
-    ['تكليفات مجموعات المقرر','ملف المجموعات','stat','1BtvRnZe21rVtDfzEX0etlshpS6WJfxZp','']
-  ],
-
-  belief: 'أؤمن أن المتعلم يبني فهمه بنفسه حين يرى ويجرّب، وأن دوري أن أصمم له الطريق، لا أن أمشيه عنه.',
-  theories: [
-    {n:'البنائية', c:'var(--red)', t:'المتعلم يبني المعرفة من خبرته. هذا ما رأيته في الروضة كل يوم، وهو أساس <em>خطة الفصل المقلوب</em>: يتعرف الطالب على المحتوى في البيت، ويبني فهمه بالنشاط داخل الفصل.'},
-    {n:'نظرية الحمل المعرفي والوسائط المتعددة', c:'var(--ochre)', t:'الصورة والكلمة معًا أقوى من الكلمة وحدها، بشرط ألا نُثقل الذاكرة. أطبّق مبادئ ماير حين أصمم عروضي، كما في <em>تصميم المقررات الإلكترونية</em>.'},
-    {n:'السلوكية', c:'var(--green)', t:'التكرار والتغذية الراجعة الفورية يثبّتان التعلم. وهذا ما بحثته في <em>أثر الاختبارات القصيرة المتكررة</em> على تحسين الفهم.'},
-    {n:'الاتصالية', c:'var(--indigo)', t:'التعلم اليوم شبكة من المصادر والأشخاص والمنصات. ومنها انطلقت أوراقي عن <em>المنصات الإلكترونية</em> و<em>التعليم الإلكتروني والذكاء الاصطناعي</em>.'}
+    ['خطة إدارة مشروع: الفصل المقلوب المدعوم بالذكاء الاصطناعي','خطة مشروع','proj','1h8vwLjTAmxp5LDsbQGYhSZgPIiOp_E3b'],
+    ['إدارة تكامل المشروع','عرض','proj','1VavM2fRhicnCUXzcTRtx_UyM63pUm0Lk'],
+    ['إدارة التواصل في المشروع','ورقة علمية','proj','1N5foGnrCf_brgqIhWnoUwAC3xuDxlgWA'],
+    ['مواصفات التقنيات الحديثة','عرض','trend','1Zf08aBMvPlHj3GsoGR_7MRPXjMP1IAsk'],
+    ['العلاقة بين التعليم الإلكتروني والذكاء الاصطناعي','ورقة بحثية','el','1eAWsA0lkgqbxDkba3C9n9Yaj5eNVOsyM'],
+    ['المنصات الإلكترونية','عرض','el','1A8UhXEYPBtH5cTyWP_PbNt9_CfTP7Y7b'],
+    ['كفايات الأفراد المتبنين للتقنيات الحديثة','ورقة بحثية','el','1OVJ4zW8j7CAuo_zDCiJJmPE_Yt6IZFVb'],
+    ['مرحلة التحليل','تكليف','des','1FLIKPOLFZCMAjr-udaa94Yhhj3s6MLLS'],
+    ['تصميم وتطوير مقررات التعليم الإلكتروني','عرض','ecd','1BZOhX5N88ho6jJxNC3WA1Tp96pKPkBvS'],
+    ['قراءة تحليلية: واقع التعليم الإلكتروني في كلية التربية','قراءة تحليلية','txt','17yKyHpuxPxq-78yJ2-tTVN6EhyLbJvn-'],
+    ['أثر الاختبارات القصيرة المتكررة على تحسين الفهم','بحث','res','1RwvoPeThUuzjcy2eZpZ0Q8oJP3ZjpCcX'],
+    ['المنهج التجريبي','عرض','res','1al2hNWGHNC-VsLrs-V1uEqCHEKD7wjOz'],
+    ['تحليل المحتوى','عرض','res','1Tpb-24LqvnQaT9oC3U4odKQ6EW1tZnaD'],
+    ['تكليفات مجموعات المقرر','ملف المجموعات','stat','1BtvRnZe21rVtDfzEX0etlshpS6WJfxZp']
   ],
 
   timeline: [
-    {y:'٢٠٢٢–٢٠٢٣', t:'بكالوريوس رياض الأطفال — جامعة جازان', d:'تقدير ممتاز مع مرتبة الشرف الثانية.', c:'var(--green)'},
-    {y:'أكتوبر ٢٠٢٣ – مارس ٢٠٢٤', t:'معلمة رياض أطفال — شركة الفرسان المكية المحدودة', d:'تعليم الأطفال بالأنشطة واللعب والتعلم الحسي.', c:'var(--ochre)'},
-    {y:'الآن', t:'ماجستير تقنيات التعليم — جامعة جازان', d:'أعمالها معلّقة في الجدار أعلاه.', c:'var(--red)'}
+    ['الآن','ماجستير تقنيات التعليم — جامعة جازان','أعمالي في المقررات معروضة في قسم الأعمال.'],
+    ['أكتوبر ٢٠٢٣ – مارس ٢٠٢٤','معلمة رياض أطفال — شركة الفرسان المكية المحدودة','تعليم الأطفال بالأنشطة واللعب والتعلم الحسي.'],
+    ['٢٠٢٢ – ٢٠٢٣','بكالوريوس رياض الأطفال — جامعة جازان','تقدير ممتاز مع مرتبة الشرف الثانية.']
   ],
+  skills: ['التصوير الفوتوغرافي','التصميم والإبداع البصري','الأدوات والتطبيقات الرقمية','البحث والاستكشاف','سرعة التعلم','العمل الجماعي','إدارة الوقت','المرونة'],
   training: [
-    ['تصميم الوسائط التعليمية المتعددة (تطوير مهني معتمد)','٦ ساعات'],
+    ['تصميم الوسائط التعليمية المتعددة','٦ ساعات'],
     ['تصميم النماذج الأولية لواجهات المستخدم',''],
     ['سفير الحياة للإسعافات الأولية',''],
     ['مهارة اتخاذ القرار','ساعتان'],
     ['السلامة والصحة المهنية','ساعة']
-  ],
-
-  /* صور مفتوحة الترخيص من ويكيميديا كومنز */
-  images: {
-    hero: {file:'Al-Qatt_Al-Asiri_Wall_Art.jpg', by:'ويكيميديا كومنز', lic:''},
-    bach: {file:'A_house_interior_in_Rijal_Alma_village,_Asir_Region,_Saudi_Arabia.jpg', by:'Richard Mortel', lic:'CC BY 2.0', alt:'Rijal_Alma_village_from_the_inside,_2021.jpg'}
-  }
+  ]
 };
 /* ================= نهاية البيانات ================= */
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const commons = (f,w) => 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=' + w;
-const commonsPage = f => 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(f);
-const thumb = id => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w800';
 const course = id => S.courses.find(c => c.id === id);
+const thumb = id => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w800';
+const ICON = {
+  cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+  star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  work:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+  cam:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  moon:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'
+};
+const ico = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
 
-/* ---- حزام القَطّ: يُرسم بالأشكال الهندسية للجدار العسيري ---- */
-const COLORS = ['#c8322b','#d9a21b','#2e7d4f','#2b3f8c'];
-function band(variant){
-  const W = 1200, ink = '#1c1a17';
-  let s = '';
-  if (variant === 0){ // صف مثلثات متقابلة مع خط أسود
-    const n = 30, w = W/n;
-    for (let i=0;i<n;i++){
-      const x=i*w, c=COLORS[i%4], c2=COLORS[(i+2)%4];
-      s += `<path d="M${x} 46 L${x+w/2} 10 L${x+w} 46Z" fill="${c}" stroke="${ink}" stroke-width="2"/>`;
-      s += `<path d="M${x+w/2} 10 L${x+w} 46 L${x+w*1.5} 10Z" fill="${c2}" opacity=".9" stroke="${ink}" stroke-width="2"/>`;
-    }
-    s += `<rect y="46" width="${W}" height="8" fill="${ink}"/><rect y="0" width="${W}" height="10" fill="${ink}"/>`;
-    return svg(W,54,s);
-  }
-  if (variant === 1){ // سلسلة معينات
-    const n = 24, w = W/n;
-    s += `<rect width="${W}" height="60" fill="#fff"/>`;
-    for (let i=0;i<n;i++){
-      const cx=i*w+w/2, c=COLORS[i%4];
-      s += `<path d="M${cx} 6 L${cx+w/2-3} 30 L${cx} 54 L${cx-w/2+3} 30Z" fill="${c}" stroke="${ink}" stroke-width="2"/>`;
-      s += `<path d="M${cx} 20 L${cx+8} 30 L${cx} 40 L${cx-8} 30Z" fill="#fff" stroke="${ink}" stroke-width="1.5"/>`;
-    }
-    s += `<rect y="0" width="${W}" height="4" fill="${ink}"/><rect y="56" width="${W}" height="4" fill="${ink}"/>`;
-    return svg(W,60,s);
-  }
-  if (variant === 2){ // مربعات سوداء ومدرّج جبلي
-    const n = 40, w = W/n;
-    for (let i=0;i<n;i++){
-      s += `<rect x="${i*w}" y="0" width="${w}" height="14" fill="${i%2?'#fff':ink}"/>`;
-      const c=COLORS[(i>>1)%4];
-      s += `<path d="M${i*w} 58 V40 H${i*w+w*.25} V28 H${i*w+w*.5} V18 H${i*w+w*.75} V28 H${i*w+w} V40 V58Z" fill="${c}" stroke="${ink}" stroke-width="1.5"/>`;
-    }
-    s += `<rect y="58" width="${W}" height="6" fill="${ink}"/>`;
-    return svg(W,64,s);
-  }
-  // 3: خطوط عمودية ملوّنة بين حدّين
-  const n = 60, w = W/n;
-  for (let i=0;i<n;i++) s += `<rect x="${i*w}" y="8" width="${w}" height="30" fill="${i%3===2?'#fff':COLORS[i%4]}" stroke="${ink}" stroke-width="1.5"/>`;
-  s += `<rect width="${W}" height="8" fill="${ink}"/><rect y="38" width="${W}" height="8" fill="${ink}"/>`;
-  return svg(W,46,s);
-}
-const svg = (w,h,inner) => `<svg class="band" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="height:clamp(30px,5vw,${h}px)" aria-hidden="true">${inner}</svg>`;
-document.querySelectorAll('[data-band]').forEach(el => el.innerHTML = band(+el.dataset.band));
+/* القائمة */
+const NAV = [['home','الرئيسية'],['about','من أنا'],['theory','الأسس النظرية'],['works','أعمالي'],['journey','المسيرة'],['contact','تواصل']];
+const navHTML = NAV.map(n => `<a href="#${n[0]}" data-s="${n[0]}">${n[1]}</a>`).join('');
+$('#menu').innerHTML = navHTML; $('#mmenu').innerHTML = navHTML;
+const burger = $('#burger'), mm = $('#mmenu');
+burger.onclick = () => { const o = mm.classList.toggle('open'); burger.setAttribute('aria-expanded', o); };
+mm.onclick = e => { if (e.target.closest('a')) { mm.classList.remove('open'); burger.setAttribute('aria-expanded', false); } };
+const so = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) document.querySelectorAll('[data-s]').forEach(a => a.classList.toggle('active', a.dataset.s === e.target.id));
+}), {rootMargin:'-45% 0px -50% 0px'});
+NAV.forEach(n => so.observe(document.getElementById(n[0])));
 
-/* ---- الواجهة ومن أنا ---- */
-$('#name').innerHTML = esc(S.name) + '<small>' + esc(S.role) + '</small>';
+/* الوضع الفاتح والداكن */
+const root = document.documentElement, tb = $('#theme');
+const setTheme = t => { root.dataset.theme = t; tb.innerHTML = ico(t === 'dark' ? 'sun' : 'moon'); try{localStorage.setItem('atyaf-theme', t)}catch(e){} };
+let saved = 'dark'; try{ saved = localStorage.getItem('atyaf-theme') || 'dark' }catch(e){}
+setTheme(saved);
+tb.onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+/* الواجهة */
+$('#name').textContent = S.name;
+$('#script').textContent = S.script;
 $('#intro').textContent = S.intro;
-$('#meta').innerHTML = S.meta.map(m => `<span>${esc(m[0])}: <b>${esc(m[1])}</b></span>`).join('');
-const H = S.images.hero;
-$('#heroImg').src = commons(H.file, 1400);
-$('#heroCredit').innerHTML = `القَطّ العسيري، فن زخرفة الجدران الذي ترسمه نساء عسير — الصورة: <a href="${commonsPage(H.file)}" target="_blank" rel="noopener">${esc(H.by)}</a>`;
+$('#portrait').innerHTML = S.photo ? `<img src="${esc(S.photo)}" alt="${esc(S.fullName)}">` : `<span class="ini">أ</span>`;
+S.tags.forEach((t, i) => $('#tag' + (i + 1)).innerHTML = t[0]);
+
+/* من أنا */
+$('#aboutTitle').textContent = S.aboutTitle;
 $('#aboutLead').textContent = S.about;
-$('#skills').innerHTML = S.skills.map(s => `<span>${esc(s)}</span>`).join('');
-$('#facts').innerHTML = S.facts.map(f => `<div><dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd></div>`).join('');
+$('#facts').innerHTML = S.facts.map(f => `<div class="fact"><span class="ic">${ico(f[0])}</span><div><b>${esc(f[1])}</b><span>${esc(f[2])}</span></div></div>`).join('');
 
-/* ---- الصورة: إن لم تظهر المصغّرة نعرض ورقة باسم العمل ---- */
-function img(id, title, c){
-  return `<img src="${thumb(id)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:${esc(JSON.stringify(title))}}));" style="--c:${c}">`;
-}
+/* الأسس */
+$('#belief').textContent = S.belief;
+$('#theories').innerHTML = S.theories.map(t => `<article class="rec-card"><h3><i class="rec-edge-dot"></i>${esc(t.n)}</h3><p>${esc(t.t)}</p><span class="use">تطبيقها: ${esc(t.use)}</span></article>`).join('');
 
-/* ---- العمل المميّز ---- */
+/* غلاف العمل: تصميم ملوّن، وتظهر فوقه صورة الملف من درايف إن كانت متاحة */
+const cover = (id, title, c) => `<div class="cover" style="--c1:${c.g[0]};--c2:${c.g[1]}"><small>${esc(c.n)}</small><strong>${esc(title)}</strong></div>
+  <img src="${thumb(id)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="this.naturalWidth>40&&this.classList.add('ok')" onerror="this.remove()">`;
+
+/* العمل المميّز */
 const F = S.feature, FC = course(F.course);
 $('#feature').innerHTML = `
-  <div class="hang"><div class="frame" style="--c:${FC.c}"><div class="mat" tabindex="0" role="button" aria-label="عرض ${esc(F.t)}" data-open="${F.id}" data-title="${esc(F.t)}">${img(F.id, F.t, FC.c)}</div></div></div>
-  <div>
+  <div class="cp-media thumb" data-open="${F.id}" data-title="${esc(F.t)}" role="button" tabindex="0" aria-label="عرض ${esc(F.t)}">${cover(F.id, F.t, FC)}</div>
+  <div class="cp-body">
+    <span class="live"><i></i>المشروع المميّز</span>
     <h3>${esc(F.t)}</h3>
     <p>${esc(F.d)}</p>
-    <div class="label" style="--c:${FC.c};margin-top:1.2rem"><p>${esc(FC.n)}${FC.p ? ' — ' + esc(FC.p) : ''}</p><span class="kind">${esc(F.k)}</span></div>
-    <button class="btn" type="button" data-open="${F.id}" data-title="${esc(F.t)}">عرض الفكرة كاملة</button>
+    <p class="meta" style="margin-top:.6rem">${esc(FC.n)}${FC.p ? ' — ' + esc(FC.p) : ''}</p>
+    <div class="btns" style="margin-top:1.4rem"><button class="pill-btn" type="button" data-open="${F.id}" data-title="${esc(F.t)}">عرض الفكرة</button></div>
   </div>`;
 
-/* ---- الجدار ---- */
+/* الأعمال */
 const used = [...new Set(S.works.map(w => w[2]))];
-$('#guide').innerHTML = `<button type="button" aria-pressed="true" data-f="all">كل الأعمال</button>` +
-  used.map(id => `<button type="button" aria-pressed="false" data-f="${id}">${esc(course(id).n)}</button>`).join('');
-$('#wall').innerHTML = S.works.map(w => {
-  const c = course(w[2]);
-  return `<article class="piece ${w[4]}" data-c="${w[2]}" data-open="${w[3]}" data-title="${esc(w[0])}" tabindex="0" role="button" aria-label="عرض ${esc(w[0])}" style="--c:${c.c}">
-    <div class="hang"><div class="frame"><div class="mat">${img(w[3], w[0], c.c)}</div></div></div>
-    <div class="label"><h3>${esc(w[0])}</h3><p>${esc(c.n)}${c.p ? '<br>' + esc(c.p) : ''}</p><span class="kind">${esc(w[1])}</span></div>
-  </article>`;
-}).join('');
-$('#guide').addEventListener('click', e => {
+$('#filters').innerHTML = `<button type="button" aria-pressed="true" data-f="all">الكل</button>` + used.map(id => `<button type="button" aria-pressed="false" data-f="${id}">${esc(course(id).n)}</button>`).join('');
+$('#projects').innerHTML = S.works.map(w => { const c = course(w[2]); return `
+  <article class="pcard" data-c="${w[2]}" data-open="${w[3]}" data-title="${esc(w[0])}" role="button" tabindex="0" aria-label="عرض ${esc(w[0])}">
+    <div class="thumb">${cover(w[3], w[0], c)}</div>
+    <div class="pbody"><h3>${esc(w[0])}</h3><p class="meta">${esc(c.n)}${c.p ? ' · ' + esc(c.p) : ''}</p>
+      <div class="row"><span class="chip">${esc(w[1])}</span><span class="open">عرض الملف</span></div></div>
+  </article>`; }).join('');
+$('#filters').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  $('#guide').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  document.querySelectorAll('.piece').forEach(p => p.hidden = !(b.dataset.f === 'all' || p.dataset.c === b.dataset.f));
+  $('#filters').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.pcard').forEach(p => p.hidden = !(b.dataset.f === 'all' || p.dataset.c === b.dataset.f));
 });
 
-/* ---- الأسس النظرية ---- */
-$('#belief').textContent = S.belief;
-$('#theories').innerHTML = S.theories.map(t => `<div class="th" style="--c:${t.c}"><h3><i></i>${esc(t.n)}</h3><p>${t.t}</p></div>`).join('');
+/* المسيرة */
+$('#timeline').innerHTML = S.timeline.map(t => `<div class="resume-job"><time>${esc(t[0])}</time><h3>${esc(t[1])}</h3><p>${esc(t[2])}</p></div>`).join('');
+$('#skills').innerHTML = S.skills.map(s => `<span class="resume-pill">${esc(s)}</span>`).join('');
+$('#training').innerHTML = '<li style="border:0;padding-bottom:.2rem"><b>الدورات التدريبية</b></li>' + S.training.map(t => `<li>${esc(t[0])}<span>${esc(t[1])}</span></li>`).join('');
 
-/* ---- البكالوريوس ---- */
-const B = S.images.bach;
-const bi = $('#bachImg');
-bi.src = commons(B.file, 900);
-bi.onerror = () => { bi.onerror = null; bi.src = commons(B.alt, 900); };
-$('#bachCredit').innerHTML = `من داخل بيت تراثي في رجال ألمع، عسير — الصورة: <a href="${commonsPage(B.file)}" target="_blank" rel="noopener">${esc(B.by)}</a>، ${esc(B.lic)}`;
-$('#timeline').innerHTML = S.timeline.map(t => `<li style="--c:${t.c}"><time>${esc(t.y)}</time><h3>${esc(t.t)}</h3><p>${esc(t.d)}</p></li>`).join('');
-$('#training').innerHTML = S.training.map(t => `<tr><td>${esc(t[0])}</td><td>${esc(t[1])}</td></tr>`).join('');
-
-/* ---- الختام ---- */
+/* تواصل */
 const m = $('#mail'); m.href = 'mailto:' + S.email; m.textContent = S.email;
-$('#fineprint').textContent = '© ' + new Date().getFullYear() + ' ' + S.name + ' — ملف إنجاز ماجستير تقنيات التعليم، جامعة جازان. صور القَطّ ورجال ألمع من ويكيميديا كومنز بتراخيص مفتوحة.';
+$('#foot').textContent = '© ' + new Date().getFullYear() + ' ' + S.fullName + ' — ملف إنجاز ماجستير تقنيات التعليم، جامعة جازان';
 
-/* ---- العارض ---- */
+/* العارض */
 const dlg = $('#viewer');
 function openViewer(id, title){
   $('#vTitle').textContent = title;
@@ -501,27 +486,11 @@ function openViewer(id, title){
   $('#vOpen').href = 'https://drive.google.com/file/d/' + id + '/view';
   dlg.showModal();
 }
-document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open]'); if (t) openViewer(t.dataset.open, t.dataset.title);
-});
-document.addEventListener('keydown', e => {
-  const t = e.target.closest && e.target.closest('[data-open]');
-  if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openViewer(t.dataset.open, t.dataset.title); }
-});
+document.addEventListener('click', e => { const t = e.target.closest('[data-open]'); if (t) openViewer(t.dataset.open, t.dataset.title); });
+document.addEventListener('keydown', e => { const t = e.target.closest && e.target.closest('[data-open]'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openViewer(t.dataset.open, t.dataset.title); } });
 $('#vClose').onclick = () => dlg.close();
 dlg.addEventListener('close', () => $('#vFrame').src = 'about:blank');
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
-
-/* ---- اللحظة الوحيدة: الحزام يرتسم حين يظهر ---- */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.4});
-document.querySelectorAll('.band-wrap.paint').forEach(b => io.observe(b));
-
-/* ---- تمييز القسم الحالي في الشريط ---- */
-const links = [...document.querySelectorAll('.nav a')];
-const so = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
-}), {rootMargin:'-45% 0px -50% 0px'});
-['about','works','theory','bachelor','contact'].forEach(id => so.observe(document.getElementById(id)));
 </script>
 </body>
 </html>
