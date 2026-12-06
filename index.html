@@ -244,6 +244,32 @@ dialog::backdrop{background:rgba(5,5,8,.72);backdrop-filter:blur(8px)}
 .dlg .acts a{background:var(--accent);color:var(--on);border-color:transparent}
 .dlg iframe{width:100%;height:100%;border:0;background:#fff}
 
+/* تعريف تقنيات التعليم */
+.evo{position:relative;margin-top:1rem}
+.evo-line{position:absolute;top:11px;right:0;left:0;height:2px;background:var(--line)}
+.evo-fill{position:absolute;top:11px;right:0;height:2px;width:0;background:var(--accent);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.years{position:relative;display:flex;justify-content:space-between;gap:.4rem}
+.yr{display:grid;justify-items:center;gap:.5rem;font-weight:700;color:var(--muted);transition:color .3s}
+.yr i{order:-1;width:22px;height:22px;border-radius:50%;background:var(--bg);border:3px solid var(--line);transition:all .4s cubic-bezier(.34,1.56,.64,1)}
+.yr.on{color:var(--text)}.yr.on i{border-color:var(--accent);background:var(--accent);transform:scale(1.25);box-shadow:0 0 0 7px rgba(169,124,102,.15)}
+.yr.done i{border-color:var(--accent)}
+.defcard{margin-top:1.6rem;border-radius:28px;padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(1rem,3vw,2rem);align-items:start}
+.defyear{font-family:var(--script);font-size:clamp(3rem,8vw,5.2rem);line-height:1;color:var(--accent);font-weight:700}
+.defsrc{font-size:.9rem;color:var(--muted)}
+.deftext{font-size:clamp(1.08rem,2vw,1.3rem);line-height:1.9;margin:.4rem 0 .9rem}
+.deffocus{display:inline-block;font-size:.85rem;padding:.25rem .9rem;border-radius:100px;background:rgba(169,124,102,.14);color:var(--text-2)}
+.defswap{animation:defIn .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes defIn{from{opacity:0;transform:translateY(14px)}}
+.defnav{display:flex;gap:.5rem;margin-top:1.2rem}
+.defnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center}
+.defnav svg{width:20px;height:20px}
+.mine{margin-top:2.4rem;border-radius:32px;padding:clamp(1.8rem,5vw,3.2rem);background:var(--accent);color:var(--on);position:relative;overflow:hidden}
+.mine::before{content:"”";position:absolute;top:-1.5rem;left:1.5rem;font-size:11rem;line-height:1;opacity:.18;font-family:var(--script)}
+.mine small{font-weight:700;opacity:.85}
+.mine p{font-family:var(--script);font-size:clamp(1.35rem,3vw,2rem);line-height:1.7;margin-top:.5rem;position:relative}
+.mine .keys{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.mine .keys span{font-size:.85rem;padding:.25rem .9rem;border-radius:100px;background:rgba(255,255,255,.2)}
+@media (max-width:640px){.defcard{grid-template-columns:1fr}.yr{font-size:.8rem}}
 @media (max-width:1100px){.th-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:1024px){
   .intro{flex-direction:column-reverse;text-align:center;justify-content:center;padding-top:2.5rem}
@@ -321,6 +347,17 @@ dialog::backdrop{background:rgba(5,5,8,.72);backdrop-filter:blur(8px)}
         <div class="about-photo rv d2" id="aboutPhoto"></div>
       </div>
       <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="def">
+    <div class="inner">
+      <span class="section-pill rv"><i></i>تقنيات التعليم</span>
+      <h2 class="title rv d1">كيف تطوّر تعريف تقنيات التعليم؟</h2>
+      <p class="sub rv d2">من الوسائل السمعية البصرية إلى تمكين المتعلم: ستة تعريفات تحكي قصة المجال. اضغط على أي سنة.</p>
+      <div class="evo rv d2"><span class="evo-line"></span><span class="evo-fill" id="evoFill"></span><div class="years" id="years"></div></div>
+      <article class="defcard glass rv d3" id="defcard"></article>
+      <div class="mine rv" id="mine"></div>
     </div>
   </section>
 
@@ -404,6 +441,17 @@ const S = {
   about: 'تخرجت في رياض الأطفال، وتعلمت هناك أن الطفل يفهم بعينه ويده قبل أذنه. أكمل اليوم في تقنيات التعليم لأبني على هذا: بيئات تعلم رقمية تفاعلية ومدروسة. أحمل الكاميرا معي دائمًا، وأرى أن الصورة الجيدة درس قصير، وأسعى لتطوير مهاراتي المعرفية والتقنية والبحثية باستمرار.',
   aboutPhoto: ['1786667395574-8121327f52c8','ركن الروضة: حيث بدأت الحكاية'],
   stats: [[15,'عملًا في الماجستير'],[8,'مقررات'],[4,'نظريات أطبّقها'],[5,'دورات تدريبية']],
+
+  defs: [
+    {y:'١٩٦٣', s:'جمعية التعليم السمعي البصري (DAVI) — دونالد إيلي', t:'فرع من النظرية والممارسة التربوية يهتم بتصميم الرسائل واستخدامها للتحكم في عملية التعلم.', f:'التركيز: الوسائل السمعية البصرية والرسالة'},
+    {y:'١٩٧٠', s:'لجنة تقنيات التعليم الأمريكية', t:'طريقة منظّمة لتصميم عملية التعليم والتعلم كلها وتنفيذها وتقويمها في ضوء أهداف محددة ونتائج البحث في التعلم والاتصال.', f:'التركيز: المنحى النظامي'},
+    {y:'١٩٧٧', s:'جمعية الاتصالات التربوية والتقنية (AECT)', t:'عملية متكاملة تشمل الأفراد والإجراءات والأفكار والأدوات والتنظيم، لتحليل مشكلات التعلم وابتكار حلولها وتنفيذها وتقويمها وإدارتها.', f:'التركيز: حل مشكلات التعلم'},
+    {y:'١٩٩٤', s:'سيلز وريتشي — AECT', t:'النظرية والتطبيق في تصميم عمليات التعلم ومصادره وتطويرها واستخدامها وإدارتها وتقويمها.', f:'التركيز: المجالات الخمسة للمجال'},
+    {y:'٢٠٠٨', s:'جانوشفسكي ومولندا — AECT', t:'دراسة وممارسة أخلاقية لتيسير التعلم وتحسين الأداء، من خلال ابتكار العمليات والمصادر التقنية المناسبة واستخدامها وإدارتها.', f:'التركيز: الأخلاقيات وتحسين الأداء'},
+    {y:'٢٠٢٣', s:'فريق تعريفات AECT — ريتزهاوبت وهيغارت', t:'الدراسة والتطبيق الأخلاقي للنظرية والبحث والممارسات لتعزيز المعرفة وتحسين التعلم والأداء وتمكين المتعلمين، عبر التصميم الاستراتيجي لخبرات التعلم وبيئاته وإدارتها وتنفيذها وتقويمها.', f:'التركيز: تمكين المتعلم وبيئات التعلم'}
+  ],
+  myDef: 'تقنيات التعليم عندي هي فنّ تصميم الطريق إلى الفهم: أن أختار لكل متعلم العملية والأداة والصورة المناسبة، وأبني له بيئة يرى فيها ويجرّب ويشارك، ثم أقيس أثرها وأحسّنها، بأمانة ومسؤولية.',
+  myKeys: ['التصميم','المتعلم أولًا','التجربة والمشاهدة','التقويم والتحسين','الأخلاقيات'],
 
   belief: 'أؤمن أن المتعلم <em>يبني فهمه بنفسه</em> حين يرى ويجرّب، ودوري أن أصمم له الطريق.',
   theories: [
@@ -505,7 +553,7 @@ addEventListener('pointermove', e => { glow.style.left = e.clientX + 'px'; glow.
 addEventListener('scroll', () => { $('#progress').style.width = (scrollY / (document.body.scrollHeight - innerHeight) * 100) + '%'; }, {passive: true});
 
 /* القائمة */
-const NAV = [['home','الرئيسية'],['about','من أنا'],['theory','الأسس'],['works','أعمالي'],['journey','المسيرة'],['contact','تواصل']];
+const NAV = [['home','الرئيسية'],['about','من أنا'],['def','التعريف'],['theory','الأسس'],['works','أعمالي'],['journey','المسيرة'],['contact','تواصل']];
 $('#menu').insertAdjacentHTML('beforeend', NAV.map(n => `<a href="#${n[0]}" data-s="${n[0]}">${n[1]}</a>`).join(''));
 $('#mmenu').innerHTML = NAV.map(n => `<a href="#${n[0]}" data-s="${n[0]}">${n[1]}</a>`).join('');
 const ind = $('#ind');
@@ -559,6 +607,29 @@ document.querySelectorAll('.th').forEach(c => {
   c.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = c.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = `perspective(700px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg) translateY(-4px)`; });
   c.addEventListener('pointerleave', () => c.style.transform = '');
 });
+
+/* تعريف تقنيات التعليم عبر الزمن */
+{
+  let di = S.defs.length - 1, dt;
+  const yrs = $('#years');
+  yrs.innerHTML = S.defs.map((d, i) => `<button class="yr" type="button" data-i="${i}"><span>${esc(d.y)}</span><i></i></button>`).join('');
+  const arrow = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="${d}"/></svg>`;
+  function showDef(i){
+    di = (i + S.defs.length) % S.defs.length; const d = S.defs[di];
+    yrs.querySelectorAll('.yr').forEach((b, k) => { b.classList.toggle('on', k === di); b.classList.toggle('done', k < di); });
+    const b = yrs.children[di], w = yrs.clientWidth;
+    $('#evoFill').style.width = (w - (b.offsetLeft + b.offsetWidth / 2)) + 'px';
+    const c = $('#defcard');
+    c.innerHTML = `<div class="defswap"><div class="defyear">${esc(d.y)}</div></div><div class="defswap"><p class="defsrc">${esc(d.s)}</p><p class="deftext">${esc(d.t)}</p><span class="deffocus">${esc(d.f)}</span>
+      <div class="defnav"><button type="button" id="dPrev" aria-label="التعريف السابق">${arrow('M9 6l6 6-6 6')}</button><button type="button" id="dNext" aria-label="التعريف التالي">${arrow('M15 6l-6 6 6 6')}</button></div></div>`;
+    $('#dPrev').onclick = () => { showDef(di - 1); hold(); }; $('#dNext').onclick = () => { showDef(di + 1); hold(); };
+  }
+  function hold(){ clearInterval(dt); dt = setInterval(() => { const r = $('#defcard').getBoundingClientRect(); if (!RM && r.top < innerHeight && r.bottom > 0) showDef(di + 1); }, 7000); }
+  yrs.addEventListener('click', e => { const b = e.target.closest('.yr'); if (b){ showDef(+b.dataset.i); hold(); } });
+  addEventListener('resize', () => showDef(di));
+  showDef(0); hold();
+  $('#mine').innerHTML = `<small>تعريفي الخاص</small><p>${esc(S.myDef)}</p><div class="keys">${S.myKeys.map(k => `<span>${esc(k)}</span>`).join('')}</div>`;
+}
 
 /* المشاريع */
 const track = $('#track');
